@@ -15,3 +15,17 @@ These are the open items for this repo.
 - [ ] Release caller (package build) once WX-3 has content.
 
 Prepared with the help of an AI assistant (Claude).
+- [ ] 21.12. Coarse cell floor for privacy · Default grid 0.1 degree, never finer than 0.01 degree; only the cell leaves the machine; a privacy check before the module is built
+- [ ] 21.12. Confirm MET Norway terms for commercial use · Data is CC BY 4.0 with credit and link; User-Agent naming program and version; under 20 requests per second; never repeat before Expires; name and logo must not use "Yr"; confirm before first release
+- [ ] 21.12. Licence check for vocabularies before shipping · CF standard names have no found licence; WMO code table carries a 2010 copyright notice; ship only own names and numeric codes, or get permission
+- [ ] 21.12. Peers share cached cell forecasts · Later: peers share forecasts per cell first and the provider is the fallback, respecting the provider's rate rule
+- [ ] 21.12. Privacy check of cell coarsening · Reviewer check before first release
+- [ ] 21.12. Release caller once WX-3 has content
+- [ ] 21.12. Remove the placeholder scaffold.toml · In the same commit that adds the first Cargo.toml
+- [ ] 21.12. Thin adapter for MET Norway in its own repo · No maintained client crate exists; name the repo with the family word; created when WX-1 is ordered
+- [ ] 21.12. Verify DWD and MeteoAlarm terms · DWD is CC BY 4.0 with source credit; MeteoAlarm terms not verified yet
+- [ ] 21.12. Weather naming rule from MET terms · The MET terms forbid the word for their brand in a service or program name; no adapter or program may contain it (decision needed)
+- [ ] 21.12. Weather: alerts terms not verified · The terms of the alert feeds (MeteoAlarm) were not read to the end; needed before the alert step
+- [ ] 21.12. Weather: old alert types library stale · The alert types library is from 2022 with one publisher; the cut says use it and help upstream; note its staleness
+- [ ] 21.12. WX-3: weather service · Commands weather.forecast, weather.now and weather.sources; forecast cache as AS2 objects with expiry from the source; coarsening grid from the profile (default 0.1 degree, floor 0.01); only the cell leaves the machine
+- [ ] 21.12. WX-5: conditions crate fs-weather-conditions · Leaf kinds weather.quantity and weather.code answer Yes, No or Open; place and time from the released ConditionSpec facts
