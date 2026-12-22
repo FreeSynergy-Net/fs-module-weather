@@ -37,3 +37,4 @@ Prepared with the help of an AI assistant (Claude).
 - [ ] license and credit are copied into every record; once the connections entry exists, reference its attribution text object instead (Advisor1 card).
 - [ ] The German texts file (`texts/de.mf2`): Haiku translation card.
 - [ ] Facets: switch to `extends = ["Object", "Readable"]` at host F3 (no Standard: no clone, no merge).
+- [ ] TAG GATES (Advisor3 row, 23.12.): before the first tag T1 a host release with owned parts (C5's 4f7c1458 line) serves samples and readings; T2 the import's write path exists as ONE word or native with its own right (a run of source.fetch only, never a person or AI typing a forecast) and one all-or-nothing unit; T3 kit rows grid >= 1 (0.01 degree floor) and south/west inside the world. Cards: license text -> the shared licence reference (fs-kernel-license) once the sheet has that field kind.
