@@ -1,0 +1,19 @@
+# Words of the weather module (Unicode MessageFormat 2). One entry per label of the Forecast kind sheet (commands.toml). Source of truth; `fs-release pack-texts` packs it. German file: card (Haiku translation).
+weather.at = Time
+weather.code = Weather code
+weather.credit = Credit
+weather.expires = Good until
+weather.forecast = Forecast
+weather.grid = Grid size (hundredths of a degree)
+weather.issued = Issued
+weather.license = Licence of the data
+weather.quantity = Quantity
+weather.reading = Reading
+weather.readings = Readings
+weather.sample = Time step
+weather.samples = Time steps
+weather.source = Source
+weather.south = Cell row (south)
+weather.unit = Unit
+weather.value = Value
+weather.west = Cell column (west)

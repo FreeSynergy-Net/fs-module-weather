@@ -1,0 +1,62 @@
+# Source of the Weather module's catalog (`fs-blueprint commands`): the Forecast kind as DATA on the object layer. Design: ideas/NOTE-weather-kind.md
+# (JOINT Advisor1 + Advisor3, 22.12.2026): the shape is the standard `fs-kernel-weather-source` (Forecast, Sample, Reading, Cell, Attribution); no second field set.
+# READ-ONLY kind: no create/update/delete word for anyone. A forecast comes only from the import of a format package (met.locationforecast.compact
+# and later ones) through the workflow `source.fetch`: ONE import = ONE all-or-nothing write unit that replaces the forecast of the same cell and
+# source (never a standalone `sample.append`); every record is `wasDerivedFrom` its source entry and keeps its attribution (R5.3).
+# The Cell is never finer than the standard's floor (0.01 degree); no person, no point, no name of a place is stored here.
+# FACETS (CUT-object-facets): the sheet keeps exactly the set below (read). At F3 it switches to extends = ["Object", "Readable"] (no Standard: no clone, no merge).
+module = "weather"
+contract = "weather"
+contract_version = "0.1.0"
+scope = "own-contract"
+form_source_level = 2
+provides = ["weather.forecast"]
+requires = []
+# No native commands: the kind is served by the host and has no write word; the import runs through the workflow source.fetch.
+commands = []
+
+# `records.read` = get, list, search. The write sets are NOT joined, so the host serves no word that changes a forecast.
+[[kinds]]
+kind = "forecasts"
+object = "Forecast"
+names = "source"
+label = "weather.forecast"
+sets = [{ "set" = "records.read", "version" = 1 }]
+field = [
+  { name = "source", basic = "text", required = true, read_only = true, label = "weather.source" },
+  { name = "grid", basic = "whole", required = true, read_only = true, label = "weather.grid" },
+  { name = "south", basic = "integer", required = true, read_only = true, label = "weather.south" },
+  { name = "west", basic = "integer", required = true, read_only = true, label = "weather.west" },
+  { name = "issued", basic = "dateTime", required = true, read_only = true, label = "weather.issued" },
+  { name = "expires", basic = "dateTime", required = true, read_only = true, label = "weather.expires" },
+  { name = "license", basic = "text", required = true, read_only = true, label = "weather.license" },
+  { name = "credit", basic = "multilineText", required = true, read_only = true, label = "weather.credit" },
+  { name = "samples", basic = "reference", target = "ForecastSample", multiple = true, owned = true, read_only = true, label = "weather.samples" },
+]
+
+# One time step: owned by its forecast, ordered by `at` (strictly rising, the standard's check), at least one reading or a code.
+[[kinds]]
+kind = "forecast-samples"
+object = "ForecastSample"
+names = "at"
+label = "weather.sample"
+sets = []
+field = [
+  { name = "at", basic = "dateTime", required = true, read_only = true, label = "weather.at" },
+  { name = "code", basic = "whole", read_only = true, label = "weather.code" },
+  { name = "readings", basic = "reference", target = "ForecastReading", multiple = true, owned = true, read_only = true, label = "weather.readings" },
+]
+
+# One quantity at one time step (each quantity once per sample). `value` is the exact decimal as text and `unit` its UCUM code: the sheet has no
+# measure field without a fixed dimension yet (card in CHECKLIST); the standard's Measure is rebuilt from the pair on read.
+[[kinds]]
+kind = "forecast-readings"
+object = "ForecastReading"
+names = "quantity"
+label = "weather.reading"
+sets = []
+field = [
+  { name = "quantity", basic = "text", required = true, read_only = true, label = "weather.quantity" },
+  { name = "value", basic = "text", required = true, read_only = true, label = "weather.value" },
+  { name = "unit", basic = "text", required = true, read_only = true, label = "weather.unit" },
+]

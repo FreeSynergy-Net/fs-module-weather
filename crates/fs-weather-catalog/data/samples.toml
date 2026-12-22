@@ -1,0 +1,142 @@
+# The fixed source id of this set: the programs point to it, they ship no copy of their own.
+source = "weather.forecast.sample"
+
+# One recorded forecast for the cell of Berlin (grid 0.1 degree, south 525, west 134), cut to four time steps. Data of MET Norway (api.met.no),
+# licence CC BY 4.0; a sample, no live data. Values are exact decimals as text with their UCUM unit (same pairs as the sheet).
+[[forecast]]
+source = "net.met.locationforecast"
+grid = 10
+south = 525
+west = 134
+issued = "2026-12-22T01:16:24Z"
+expires = "2026-12-22T03:15:06Z"
+license = "CC-BY-4.0"
+credit = "Weather data from MET Norway (api.met.no), licence CC BY 4.0: https://api.met.no/doc/License"
+
+[[forecast.sample]]
+at = "2026-12-22T02:00:00Z"
+code = 2
+[[forecast.sample.reading]]
+quantity = "air_temperature"
+value = "3.6"
+unit = "Cel"
+[[forecast.sample.reading]]
+quantity = "relative_humidity"
+value = "98.9"
+unit = "%"
+[[forecast.sample.reading]]
+quantity = "wind_speed"
+value = "2.1"
+unit = "m/s"
+[[forecast.sample.reading]]
+quantity = "wind_from_direction"
+value = "144.3"
+unit = "deg"
+[[forecast.sample.reading]]
+quantity = "air_pressure_at_sea_level"
+value = "1007.4"
+unit = "hPa"
+[[forecast.sample.reading]]
+quantity = "cloud_area_fraction"
+value = "54.7"
+unit = "%"
+[[forecast.sample.reading]]
+quantity = "precipitation_amount"
+value = "0.0"
+unit = "mm"
+
+[[forecast.sample]]
+at = "2026-12-22T03:00:00Z"
+code = 3
+[[forecast.sample.reading]]
+quantity = "air_temperature"
+value = "3.0"
+unit = "Cel"
+[[forecast.sample.reading]]
+quantity = "relative_humidity"
+value = "98.9"
+unit = "%"
+[[forecast.sample.reading]]
+quantity = "wind_speed"
+value = "2.4"
+unit = "m/s"
+[[forecast.sample.reading]]
+quantity = "wind_from_direction"
+value = "139.0"
+unit = "deg"
+[[forecast.sample.reading]]
+quantity = "air_pressure_at_sea_level"
+value = "1007.4"
+unit = "hPa"
+[[forecast.sample.reading]]
+quantity = "cloud_area_fraction"
+value = "93.7"
+unit = "%"
+[[forecast.sample.reading]]
+quantity = "precipitation_amount"
+value = "0.0"
+unit = "mm"
+
+[[forecast.sample]]
+at = "2026-12-22T04:00:00Z"
+code = 3
+[[forecast.sample.reading]]
+quantity = "air_temperature"
+value = "2.5"
+unit = "Cel"
+[[forecast.sample.reading]]
+quantity = "relative_humidity"
+value = "99.4"
+unit = "%"
+[[forecast.sample.reading]]
+quantity = "wind_speed"
+value = "2.3"
+unit = "m/s"
+[[forecast.sample.reading]]
+quantity = "wind_from_direction"
+value = "131.0"
+unit = "deg"
+[[forecast.sample.reading]]
+quantity = "air_pressure_at_sea_level"
+value = "1007.1"
+unit = "hPa"
+[[forecast.sample.reading]]
+quantity = "cloud_area_fraction"
+value = "100.0"
+unit = "%"
+[[forecast.sample.reading]]
+quantity = "precipitation_amount"
+value = "0.0"
+unit = "mm"
+
+[[forecast.sample]]
+at = "2026-12-22T05:00:00Z"
+code = 45
+[[forecast.sample.reading]]
+quantity = "air_temperature"
+value = "2.2"
+unit = "Cel"
+[[forecast.sample.reading]]
+quantity = "relative_humidity"
+value = "99.7"
+unit = "%"
+[[forecast.sample.reading]]
+quantity = "wind_speed"
+value = "2.5"
+unit = "m/s"
+[[forecast.sample.reading]]
+quantity = "wind_from_direction"
+value = "133.5"
+unit = "deg"
+[[forecast.sample.reading]]
+quantity = "air_pressure_at_sea_level"
+value = "1007.4"
+unit = "hPa"
+[[forecast.sample.reading]]
+quantity = "cloud_area_fraction"
+value = "100.0"
+unit = "%"
+[[forecast.sample.reading]]
+quantity = "precipitation_amount"
+value = "0.0"
+unit = "mm"

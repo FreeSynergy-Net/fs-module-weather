@@ -1,0 +1,166 @@
+{
+  "commands": [],
+  "contract": "weather",
+  "contract_version": "0.1.0",
+  "form_source_level": 2,
+  "generated": "by `fs-blueprint commands` from commands.toml: do not edit",
+  "kinds": [
+    {
+      "extends": [],
+      "fields": [
+        {
+          "basic": "text",
+          "label": "weather.source",
+          "name": "source",
+          "read_only": true,
+          "required": true
+        },
+        {
+          "basic": "whole",
+          "label": "weather.grid",
+          "name": "grid",
+          "read_only": true,
+          "required": true
+        },
+        {
+          "basic": "integer",
+          "label": "weather.south",
+          "name": "south",
+          "read_only": true,
+          "required": true
+        },
+        {
+          "basic": "integer",
+          "label": "weather.west",
+          "name": "west",
+          "read_only": true,
+          "required": true
+        },
+        {
+          "basic": "dateTime",
+          "label": "weather.issued",
+          "name": "issued",
+          "read_only": true,
+          "required": true
+        },
+        {
+          "basic": "dateTime",
+          "label": "weather.expires",
+          "name": "expires",
+          "read_only": true,
+          "required": true
+        },
+        {
+          "basic": "text",
+          "label": "weather.license",
+          "name": "license",
+          "read_only": true,
+          "required": true
+        },
+        {
+          "basic": "multilineText",
+          "label": "weather.credit",
+          "name": "credit",
+          "read_only": true,
+          "required": true
+        },
+        {
+          "basic": "reference",
+          "label": "weather.samples",
+          "multiple": true,
+          "name": "samples",
+          "read_only": true,
+          "target": "ForecastSample"
+        }
+      ],
+      "kind": "forecasts",
+      "label": "weather.forecast",
+      "names": "source",
+      "object": "Forecast",
+      "owned": [
+        "samples"
+      ],
+      "sets": [
+        {
+          "set": "records.read",
+          "version": 1
+        }
+      ],
+      "standard": "weather"
+    },
+    {
+      "extends": [],
+      "fields": [
+        {
+          "basic": "dateTime",
+          "label": "weather.at",
+          "name": "at",
+          "read_only": true,
+          "required": true
+        },
+        {
+          "basic": "whole",
+          "label": "weather.code",
+          "name": "code",
+          "read_only": true
+        },
+        {
+          "basic": "reference",
+          "label": "weather.readings",
+          "multiple": true,
+          "name": "readings",
+          "read_only": true,
+          "target": "ForecastReading"
+        }
+      ],
+      "kind": "forecast-samples",
+      "label": "weather.sample",
+      "names": "at",
+      "object": "ForecastSample",
+      "owned": [
+        "readings"
+      ],
+      "sets": [],
+      "standard": "weather"
+    },
+    {
+      "extends": [],
+      "fields": [
+        {
+          "basic": "text",
+          "label": "weather.quantity",
+          "name": "quantity",
+          "read_only": true,
+          "required": true
+        },
+        {
+          "basic": "text",
+          "label": "weather.value",
+          "name": "value",
+          "read_only": true,
+          "required": true
+        },
+        {
+          "basic": "text",
+          "label": "weather.unit",
+          "name": "unit",
+          "read_only": true,
+          "required": true
+        }
+      ],
+      "kind": "forecast-readings",
+      "label": "weather.reading",
+      "names": "quantity",
+      "object": "ForecastReading",
+      "sets": [],
+      "standard": "weather"
+    }
+  ],
+  "module": "weather",
+  "provides": [
+    "weather.forecast"
+  ],
+  "requires": [],
+  "scope": "own-contract",
+  "version": "0.0.1"
+}
