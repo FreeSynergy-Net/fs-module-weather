@@ -8,7 +8,7 @@
   <description>
     <p>The read-only kind Forecast (a forecast for a place with its source, licence and time steps) and a recorded sample set.</p>
     <p>Offers: the kinds of its sheet, served by the object host. No forecast can arrive yet (no import).</p>
-    <p>Needs: the object host (fs-module-host) and the settings module.</p>
+    <p>Needs: the object host (fs-module-host).</p>
   </description>
   <releases>
     <release version="0.0.1"/>
