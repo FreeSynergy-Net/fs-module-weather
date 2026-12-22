@@ -2,7 +2,7 @@
 # comes from the external icon theme (fs-icons-base), so the theme is exchangeable and no icon is drawn or held here.
 # The codes are ours (the numbers of the symbol table of the source, `data/met.toml` of the source crate); a code this table does not know shows
 # `unknown`. `twilight` is optional and falls back to `day`; `night` falls back to `day` where a theme has no night name.
-unknown = "weather-severe-alert"
+unknown = "dialog-question"
 
 [[code]]
 code = 0
