@@ -16,7 +16,7 @@ jobs:
     permissions:
       actions: read
       contents: write
-    uses: FreeSynergy-Net/fs-tool-release/.github/workflows/release.yml@65065aa3f3d0c9f3536b1a040f7a3a9a12fe9424
+    uses: FreeSynergy-Net/fs-tool-release/.github/workflows/release.yml@f99a18f2cb76db63a0200550325eec78e5c50c63
     with:
       kind: module                  # library mode must be asked for; an empty `binaries` without it is an error (no silent release without packages)
       # binaries stays EMPTY
