@@ -36,3 +36,25 @@ fn the_forecast_has_rising_steps_and_each_quantity_once() {
         assert_eq!(q.len(), n, "a quantity twice in one step");
     }
 }
+
+/// T3 (advisor row 23.12.): the cell of a forecast is never finer than the standard's floor (0.01 degree = grid 1 hundredth of a degree)
+/// and its row/column lie inside the world (latitude -90..90, longitude -180..180, in cells of `grid` hundredths of a degree).
+#[test]
+fn the_cell_is_not_finer_than_the_floor_and_lies_inside_the_world() {
+    let t = set();
+    for f in t["forecast"].as_array().expect("forecasts") {
+        let grid = f["grid"].as_integer().expect("grid");
+        assert!(grid >= 1, "a grid finer than 0.01 degree: {grid}");
+        let south = f["south"].as_integer().expect("south");
+        let west = f["west"].as_integer().expect("west");
+        // a cell [i * grid, (i + 1) * grid) hundredths of a degree must start inside -9000..9000 (lat) and -18000..18000 (lon)
+        assert!(
+            (-9000..9000).contains(&(south * grid)),
+            "south outside the world"
+        );
+        assert!(
+            (-18000..18000).contains(&(west * grid)),
+            "west outside the world"
+        );
+    }
+}
