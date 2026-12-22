@@ -16,6 +16,14 @@
           "required": true
         },
         {
+          "basic": "reference",
+          "label": "weather.derived-from",
+          "name": "derivedFrom",
+          "read_only": true,
+          "required": true,
+          "target": "SourceEntry"
+        },
+        {
           "basic": "whole",
           "label": "weather.grid",
           "name": "grid",

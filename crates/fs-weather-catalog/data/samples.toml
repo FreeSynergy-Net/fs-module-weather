@@ -5,6 +5,7 @@ source = "weather.forecast.sample"
 # licence CC BY 4.0; a sample, no live data. Values are exact decimals as text with their UCUM unit (same pairs as the sheet).
 [[forecast]]
 source = "net.met.locationforecast"
+derivedFrom = "source-entry:net.met.locationforecast"
 grid = 10
 south = 525
 west = 134

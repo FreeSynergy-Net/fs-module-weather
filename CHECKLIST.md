@@ -34,5 +34,6 @@ Prepared with the help of an AI assistant (Claude).
 - [ ] 23.12. First slice (c10, local branch c10/forecast-sheet, not pushed): `commands.toml` (Forecast, ForecastSample, ForecastReading as read-only kinds), generated `catalog/commands.json`, crate `fs-weather-catalog` (CATALOG, SAMPLES), `texts/en.mf2`, `data/samples.toml` (set `weather.forecast.sample`), `data/icons.toml`; 5 rows. Needs two advisor rows, then one push, a first tag and the catalog entries in fs-tool-release (capability `weather`, `[[module]] weather`, branch of C11).
 - [ ] The import path: the host's `import` for a format package, the workflow `source.fetch` (one all-or-nothing write unit incl. replace by cell + source, only under the import run), the source entry from the connections module; `wasDerivedFrom` and the attribution on every record (NOTE-weather-kind.md §2, §9).
 - [ ] The sheet has no `measure` field without a fixed dimension: a reading's `value` is exact decimal text + `unit` (UCUM) today; a per-row dimension (from the quantity) replaces the pair.
+- [ ] license and credit are copied into every record; once the connections entry exists, reference its attribution text object instead (Advisor1 card).
 - [ ] The German texts file (`texts/de.mf2`): Haiku translation card.
 - [ ] Facets: switch to `extends = ["Object", "Readable"]` at host F3 (no Standard: no clone, no merge).

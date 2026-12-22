@@ -51,3 +51,21 @@ fn the_crate_copy_is_the_generated_catalog() {
         "run `fs-blueprint commands` and copy catalog/commands.json to crates/fs-weather-catalog/data/"
     );
 }
+
+#[test]
+fn a_forecast_must_name_the_source_entry_it_was_derived_from() {
+    let c = catalog();
+    let forecast = &c["kinds"][0];
+    let f = forecast["fields"]
+        .as_array()
+        .expect("fields")
+        .iter()
+        .find(|f| f["name"] == "derivedFrom")
+        .expect("the derivedFrom field");
+    assert_eq!(f["basic"], "reference");
+    assert_eq!(
+        f["required"], true,
+        "an import without the source entry must be refused"
+    );
+    assert_eq!(f["read_only"], true);
+}

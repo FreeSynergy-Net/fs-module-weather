@@ -24,6 +24,8 @@ label = "weather.forecast"
 sets = [{ "set" = "records.read", "version" = 1 }]
 field = [
   { name = "source", basic = "text", required = true, read_only = true, label = "weather.source" },
+  # wasDerivedFrom (NOTE-weather-kind §2, R5.3): the source entry (a record of the connections module) this forecast was fetched through; an import without it is refused.
+  { name = "derivedFrom", basic = "reference", target = "SourceEntry", required = true, read_only = true, label = "weather.derived-from" },
   { name = "grid", basic = "whole", required = true, read_only = true, label = "weather.grid" },
   { name = "south", basic = "integer", required = true, read_only = true, label = "weather.south" },
   { name = "west", basic = "integer", required = true, read_only = true, label = "weather.west" },

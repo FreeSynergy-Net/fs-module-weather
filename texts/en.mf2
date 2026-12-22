@@ -2,6 +2,7 @@
 weather.at = Time
 weather.code = Weather code
 weather.credit = Credit
+weather.derived-from = Derived from (source entry)
 weather.expires = Good until
 weather.forecast = Forecast
 weather.grid = Grid size (hundredths of a degree)
