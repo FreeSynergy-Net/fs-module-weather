@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<component type="addon">
+  <id>net.freesynergy.weather</id>
+  <name>fs-module-weather</name>
+  <summary>Weather forecasts for places, read-only</summary>
+  <metadata_license>CC0-1.0</metadata_license>
+  <project_license>MIT OR Apache-2.0</project_license>
+  <description>
+    <p>The read-only kind Forecast (a forecast for a place with its source, licence and time steps) and a recorded sample set.</p>
+    <p>Offers: the kinds of its sheet, served by the object host. No forecast can arrive yet (no import).</p>
+    <p>Needs: the object host (fs-module-host) and the settings module.</p>
+  </description>
+  <releases>
+    <release version="0.0.1"/>
+  </releases>
+</component>

@@ -4,7 +4,7 @@ The weather module: the one source of truth for weather facts at a coarsened pla
 
 ## Status
 
-First slice: the catalog of the READ-ONLY `Forecast` kind (shape of the weather-source standard: cell, issued, expires, attribution, samples with readings), the fixed sample set `weather.forecast.sample` (one recorded forecast, MET Norway, CC BY 4.0) and the weather icon table. A forecast is made only by the import of a format package through the workflow `source.fetch`. The host, the import and the source entries come with their modules; open items are in CHECKLIST.md.
+First slice: a sheet module (data only, no code): the READ-ONLY `Forecast` kind (shape of the weather-source standard: cell, issued, expires, attribution, samples with readings) and the fixed sample set `weather.sample` (one recorded forecast, MET Norway, CC BY 4.0, `samples.toml`). A forecast is made only by the import of a source (not built yet). No host shows the sample yet.
 
 ## Part of FreeSynergy
 
