@@ -11,7 +11,3 @@
 /// The generated catalog of the module (JSON text), a byte-equal copy of `catalog/commands.json` inside the crate (the test
 /// `the_crate_copy_is_the_generated_catalog` proves it), so the crate can be packaged.
 pub const CATALOG: &str = include_str!("../data/commands.json");
-
-/// The fixed sample set `weather.forecast.sample` (TOML): one recorded forecast of MET Norway for the cell of Berlin, cut to four time steps.
-/// Programs point to the source id, they ship no copy of their own.
-pub const SAMPLES: &str = include_str!("../data/samples.toml");

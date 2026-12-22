@@ -2,14 +2,16 @@
 use toml::Table;
 
 fn set() -> Table {
-    fs_weather_catalog::SAMPLES
+    // The sample set is DATA at the package root (`samples.toml`, S1), not part of a code crate.
+    std::fs::read_to_string(concat!(env!("CARGO_MANIFEST_DIR"), "/../../samples.toml"))
+        .expect("samples.toml at the package root")
         .parse()
         .expect("the samples are TOML")
 }
 
 #[test]
 fn the_set_has_the_id_the_programs_point_to() {
-    assert_eq!(set()["source"].as_str(), Some("weather.forecast.sample"));
+    assert_eq!(set()["source"].as_str(), Some("weather.sample"));
 }
 
 #[test]

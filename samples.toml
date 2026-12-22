@@ -1,5 +1,5 @@
 # The fixed source id of this set: the programs point to it, they ship no copy of their own.
-source = "weather.forecast.sample"
+source = "weather.sample"
 
 # One recorded forecast for the cell of Berlin (grid 0.1 degree, south 525, west 134), cut to four time steps. Data of MET Norway (api.met.no),
 # licence CC BY 4.0; a sample, no live data. Values are exact decimals as text with their UCUM unit (same pairs as the sheet).
